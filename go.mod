@@ -1,6 +1,6 @@
 module github.com/bitrise-io/bitrise-plugins-init
 
-go 1.22.0
+go 1.25.0
 
 require (
 	github.com/bitrise-io/bitrise-init v0.0.0-20260218153855-a39cf058bdb8
@@ -38,7 +38,7 @@ require (
 	golang.org/x/exp v0.0.0-20240909161429-701f63a606c0 // indirect
 	golang.org/x/sys v0.29.0 // indirect
 	golang.org/x/term v0.28.0 // indirect
-	golang.org/x/text v0.21.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	howett.net/plist v1.0.0 // indirect
 )
